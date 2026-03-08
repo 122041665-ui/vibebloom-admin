@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}VibeBloom Admin{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+    <div class="admin-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-dot"></div>
+                <div>
+                    <h1>VibeBloom</h1>
+                    <span>Admin</span>
+                </div>
+            </div>
+
+            <nav class="menu">
+                <a href="{{ url_for('admin.dashboard') }}">Dashboard</a>
+                <a href="{{ url_for('admin.places') }}">Lugares</a>
+                <a href="{{ url_for('admin.users') }}">Usuarios</a>
+                <a href="{{ url_for('admin.reviews') }}">Reseñas</a>
+                <a href="{{ url_for('admin.photos') }}">Fotos</a>
+                <a href="{{ url_for('admin.stats') }}">Estadísticas</a>
+                <a href="{{ url_for('admin.settings') }}">Configuración</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <h2>{% block page_title %}Panel Administrativo{% endblock %}</h2>
+                    <p>{% block page_subtitle %}Panel general de VibeBloom{% endblock %}</p>
+                </div>
+
+                <div class="topbar-actions">
+                    <input type="text" placeholder="Buscar..." class="search-input">
+                    <a href="/" class="btn btn-ghost">Cerrar sesión</a>
+                </div>
+            </header>
+
+            <section class="content-area">
+                {% block content %}{% endblock %}
+            </section>
+        </main>
+    </div>
+</body>
+</html>

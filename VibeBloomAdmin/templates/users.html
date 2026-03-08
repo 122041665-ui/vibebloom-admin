@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}Usuarios | VibeBloom Admin{% endblock %}
+{% block page_title %}Gestión de usuarios{% endblock %}
+{% block page_subtitle %}Perfiles registrados dentro de la plataforma{% endblock %}
+
+{% block content %}
+<div class="toolbar">
+    <input type="text" class="search-input big" placeholder="Buscar usuario por nombre o correo...">
+    <div class="toolbar-actions">
+        <button class="btn btn-ghost">Filtrar</button>
+        <button class="btn btn-primary">Nuevo usuario</button>
+    </div>
+</div>
+
+<div class="user-list">
+    <div class="user-card">
+        <div class="avatar">R</div>
+        <div class="user-info">
+            <h3>Rafael Reséndiz</h3>
+            <p>rafael@correo.com</p>
+            <span>Rol: Administrador</span>
+        </div>
+        <div class="card-actions">
+            <a href="{{ url_for('admin.edit_user', user_id=1) }}" class="btn btn-primary">Editar</a>
+            <button class="btn btn-danger">Eliminar</button>
+        </div>
+    </div>
+
+    <div class="user-card">
+        <div class="avatar">M</div>
+        <div class="user-info">
+            <h3>Mariana López</h3>
+            <p>mariana@correo.com</p>
+            <span>Rol: Usuario</span>
+        </div>
+        <div class="card-actions">
+            <a href="{{ url_for('admin.edit_user', user_id=2) }}" class="btn btn-primary">Editar</a>
+            <button class="btn btn-danger">Eliminar</button>
+        </div>
+    </div>
+
+    <div class="user-card">
+        <div class="avatar">C</div>
+        <div class="user-info">
+            <h3>Carlos Vega</h3>
+            <p>carlos@correo.com</p>
+            <span>Rol: Moderador</span>
+        </div>
+        <div class="card-actions">
+            <a href="{{ url_for('admin.edit_user', user_id=3) }}" class="btn btn-primary">Editar</a>
+            <button class="btn btn-danger">Eliminar</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

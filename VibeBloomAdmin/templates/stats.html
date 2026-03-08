@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block title %}Estadísticas | VibeBloom Admin{% endblock %}
+{% block page_title %}Estadísticas{% endblock %}
+{% block page_subtitle %}Indicadores visuales de la plataforma{% endblock %}
+
+{% block content %}
+<div class="stats-grid">
+    <div class="stat-card">
+        <span>Usuarios nuevos este mes</span>
+        <h3>124</h3>
+        <p>Incremento frente al mes anterior</p>
+    </div>
+
+    <div class="stat-card">
+        <span>Lugares más visitados</span>
+        <h3>18</h3>
+        <p>Top de lugares con mayor interacción</p>
+    </div>
+
+    <div class="stat-card">
+        <span>Promedio de calificación</span>
+        <h3>4.6</h3>
+        <p>Evaluación general del contenido</p>
+    </div>
+
+    <div class="stat-card">
+        <span>Fotos aprobadas</span>
+        <h3>653</h3>
+        <p>Contenido aprobado por moderación</p>
+    </div>
+</div>
+
+<div class="panel-grid">
+    <div class="panel-card">
+        <h3>Resumen visual</h3>
+        <div class="fake-chart"></div>
+    </div>
+
+    <div class="panel-card">
+        <h3>Categorías populares</h3>
+        <div class="list-item"><strong>Restaurantes</strong><p>Mayor número de registros</p></div>
+        <div class="list-item"><strong>Cafeterías</strong><p>Alta interacción visual</p></div>
+        <div class="list-item"><strong>Parques</strong><p>Mayor guardado en favoritos</p></div>
+    </div>
+</div>
+{% endblock %}

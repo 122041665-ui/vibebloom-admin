@@ -1,0 +1,127 @@
+{% extends 'base.html' %}
+
+{% block title %}Editar lugar | VibeBloom Admin{% endblock %}
+{% block page_title %}Editar lugar{% endblock %}
+{% block page_subtitle %}Actualiza la información visual y descriptiva del lugar{% endblock %}
+
+{% block content %}
+<div class="edit-layout">
+    <div class="edit-main-card">
+        <div class="section-head">
+            <h3>Información general</h3>
+            <span class="pill">Lugar ID: {{ place_id }}</span>
+        </div>
+
+        <form class="edit-form">
+            <div class="form-grid">
+                <div class="field">
+                    <label>Nombre del lugar</label>
+                    <input type="text" value="La Terraza" placeholder="Nombre del lugar">
+                </div>
+
+                <div class="field">
+                    <label>Tipo</label>
+                    <select>
+                        <option>Restaurante</option>
+                        <option>Cafetería</option>
+                        <option>Bar</option>
+                        <option>Antro</option>
+                        <option>Parque</option>
+                        <option>Plaza</option>
+                        <option>Mirador</option>
+                        <option>Museo</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Ciudad</label>
+                    <input type="text" value="Querétaro" placeholder="Ciudad">
+                </div>
+
+                <div class="field">
+                    <label>Usuario que lo subió</label>
+                    <input type="text" value="Rafael Reséndiz" placeholder="Usuario">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Descripción</label>
+                <textarea rows="6" placeholder="Describe el lugar, ambiente y experiencia">Espacio moderno con ambiente relajado, ideal para reuniones, salidas y momentos tranquilos.</textarea>
+            </div>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label>Rango de precio</label>
+                    <select>
+                        <option>$</option>
+                        <option>$$</option>
+                        <option>$$$</option>
+                        <option>$$$$</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Estado de publicación</label>
+                    <select>
+                        <option>Publicado</option>
+                        <option>Pendiente</option>
+                        <option>Oculto</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="section-head section-space">
+                <h3>Fotos del lugar</h3>
+                <button type="button" class="btn btn-ghost">Agregar foto</button>
+            </div>
+
+            <div class="photo-mini-grid">
+                <div class="mini-photo-card">
+                    <div class="mini-photo placeholder"></div>
+                    <div class="mini-photo-actions">
+                        <button type="button" class="btn btn-ghost btn-sm">Cambiar</button>
+                        <button type="button" class="btn btn-danger btn-sm">Eliminar</button>
+                    </div>
+                </div>
+
+                <div class="mini-photo-card">
+                    <div class="mini-photo placeholder"></div>
+                    <div class="mini-photo-actions">
+                        <button type="button" class="btn btn-ghost btn-sm">Cambiar</button>
+                        <button type="button" class="btn btn-danger btn-sm">Eliminar</button>
+                    </div>
+                </div>
+
+                <div class="mini-photo-card">
+                    <div class="mini-photo placeholder"></div>
+                    <div class="mini-photo-actions">
+                        <button type="button" class="btn btn-ghost btn-sm">Cambiar</button>
+                        <button type="button" class="btn btn-danger btn-sm">Eliminar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <a href="{{ url_for('admin.places') }}" class="btn btn-ghost">Cancelar</a>
+                <button type="button" class="btn btn-primary">Guardar cambios</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="edit-side-card">
+        <h3>Vista rápida</h3>
+        <div class="preview-place">
+            <div class="preview-image placeholder"></div>
+            <div class="preview-body">
+                <div class="pill-row">
+                    <span class="pill">Restaurante</span>
+                    <span class="pill">Querétaro</span>
+                </div>
+                <h4>La Terraza</h4>
+                <p>Espacio moderno, agradable y con enfoque en experiencia visual.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

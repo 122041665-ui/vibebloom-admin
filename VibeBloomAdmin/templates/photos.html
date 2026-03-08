@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block title %}Fotos | VibeBloom Admin{% endblock %}
+{% block page_title %}Gestión de fotos{% endblock %}
+{% block page_subtitle %}Contenido visual cargado por los usuarios{% endblock %}
+
+{% block content %}
+<div class="toolbar">
+    <input type="text" class="search-input big" placeholder="Buscar foto, lugar o usuario...">
+    <div class="toolbar-actions">
+        <button class="btn btn-ghost">Filtrar</button>
+    </div>
+</div>
+
+<div class="cards-grid">
+    <div class="photo-card">
+        <div class="photo-box placeholder"></div>
+        <div class="photo-info">
+            <h3>La Terraza</h3>
+            <p>Subida por Rafael</p>
+            <div class="meta-row">
+                <span>Foto ID: 1</span>
+                <span>Principal</span>
+            </div>
+            <div class="card-actions">
+                <a href="{{ url_for('admin.edit_photo', photo_id=1) }}" class="btn btn-primary">Editar</a>
+                <button class="btn btn-danger">Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <div class="photo-box placeholder"></div>
+        <div class="photo-info">
+            <h3>Luna Café</h3>
+            <p>Subida por Andrea</p>
+            <div class="meta-row">
+                <span>Foto ID: 2</span>
+                <span>Galería</span>
+            </div>
+            <div class="card-actions">
+                <a href="{{ url_for('admin.edit_photo', photo_id=2) }}" class="btn btn-primary">Editar</a>
+                <button class="btn btn-danger">Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-card">
+        <div class="photo-box placeholder"></div>
+        <div class="photo-info">
+            <h3>Parque Aurora</h3>
+            <p>Subida por Carlos</p>
+            <div class="meta-row">
+                <span>Foto ID: 3</span>
+                <span>Portada</span>
+            </div>
+            <div class="card-actions">
+                <a href="{{ url_for('admin.edit_photo', photo_id=3) }}" class="btn btn-primary">Editar</a>
+                <button class="btn btn-danger">Eliminar</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

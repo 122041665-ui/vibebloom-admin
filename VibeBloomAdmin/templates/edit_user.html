@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+
+{% block title %}Editar usuario | VibeBloom Admin{% endblock %}
+{% block page_title %}Editar usuario{% endblock %}
+{% block page_subtitle %}Administra la información general del perfil{% endblock %}
+
+{% block content %}
+<div class="edit-layout">
+    <div class="edit-main-card">
+        <div class="section-head">
+            <h3>Perfil del usuario</h3>
+            <span class="pill">Usuario ID: {{ user_id }}</span>
+        </div>
+
+        <form class="edit-form">
+            <div class="profile-edit-head">
+                <div class="avatar avatar-large">R</div>
+                <div class="profile-edit-meta">
+                    <h4>Rafael Reséndiz</h4>
+                    <p>Administrador de la plataforma</p>
+                    <button type="button" class="btn btn-ghost">Cambiar foto</button>
+                </div>
+            </div>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label>Nombre completo</label>
+                    <input type="text" value="Rafael Reséndiz Vázquez" placeholder="Nombre completo">
+                </div>
+
+                <div class="field">
+                    <label>Correo electrónico</label>
+                    <input type="email" value="rafael@correo.com" placeholder="Correo">
+                </div>
+
+                <div class="field">
+                    <label>Rol</label>
+                    <select>
+                        <option>Administrador</option>
+                        <option>Moderador</option>
+                        <option>Usuario</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Estado</label>
+                    <select>
+                        <option>Activo</option>
+                        <option>Inactivo</option>
+                        <option>Suspendido</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="section-head section-space">
+                <h3>Seguridad</h3>
+            </div>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label>Nueva contraseña</label>
+                    <input type="password" placeholder="********">
+                </div>
+
+                <div class="field">
+                    <label>Confirmar contraseña</label>
+                    <input type="password" placeholder="********">
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <a href="{{ url_for('admin.users') }}" class="btn btn-ghost">Cancelar</a>
+                <button type="button" class="btn btn-primary">Guardar cambios</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="edit-side-card">
+        <h3>Resumen del usuario</h3>
+        <div class="summary-list">
+            <div class="summary-item">
+                <strong>Rol</strong>
+                <p>Administrador</p>
+            </div>
+            <div class="summary-item">
+                <strong>Lugares creados</strong>
+                <p>14</p>
+            </div>
+            <div class="summary-item">
+                <strong>Reseñas realizadas</strong>
+                <p>29</p>
+            </div>
+            <div class="summary-item">
+                <strong>Estado</strong>
+                <p>Activo</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

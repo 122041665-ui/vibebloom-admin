@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}Configuración | VibeBloom Admin{% endblock %}
+{% block page_title %}Configuración{% endblock %}
+{% block page_subtitle %}Ajustes generales del panel administrativo{% endblock %}
+
+{% block content %}
+<div class="settings-grid">
+    <div class="panel-card">
+        <h3>Perfil del administrador</h3>
+        <div class="field">
+            <label>Nombre</label>
+            <input type="text" value="Rafael Reséndiz">
+        </div>
+        <div class="field">
+            <label>Correo</label>
+            <input type="email" value="admin@vibebloom.com">
+        </div>
+        <button class="btn btn-primary">Guardar cambios</button>
+    </div>
+
+    <div class="panel-card">
+        <h3>Seguridad</h3>
+        <div class="field">
+            <label>Nueva contraseña</label>
+            <input type="password" placeholder="********">
+        </div>
+        <div class="field">
+            <label>Confirmar contraseña</label>
+            <input type="password" placeholder="********">
+        </div>
+        <button class="btn btn-primary">Actualizar contraseña</button>
+    </div>
+
+    <div class="panel-card">
+        <h3>Preferencias del panel</h3>
+        <div class="field">
+            <label>Tema</label>
+            <select>
+                <option>Claro</option>
+                <option>Oscuro</option>
+            </select>
+        </div>
+        <div class="field">
+            <label>Idioma</label>
+            <select>
+                <option>Español</option>
+                <option>English</option>
+            </select>
+        </div>
+        <button class="btn btn-ghost">Aplicar</button>
+    </div>
+</div>
+{% endblock %}

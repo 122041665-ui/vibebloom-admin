@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+
+{% block title %}Editar reseña | VibeBloom Admin{% endblock %}
+{% block page_title %}Editar reseña{% endblock %}
+{% block page_subtitle %}Modera y actualiza el contenido de la reseña{% endblock %}
+
+{% block content %}
+<div class="edit-layout">
+    <div class="edit-main-card">
+        <div class="section-head">
+            <h3>Detalle de la reseña</h3>
+            <span class="pill">Reseña ID: {{ review_id }}</span>
+        </div>
+
+        <form class="edit-form">
+            <div class="form-grid">
+                <div class="field">
+                    <label>Lugar</label>
+                    <input type="text" value="La Terraza" placeholder="Lugar">
+                </div>
+
+                <div class="field">
+                    <label>Usuario</label>
+                    <input type="text" value="Mariana López" placeholder="Usuario">
+                </div>
+
+                <div class="field">
+                    <label>Calificación</label>
+                    <select>
+                        <option>1 estrella</option>
+                        <option>2 estrellas</option>
+                        <option>3 estrellas</option>
+                        <option>4 estrellas</option>
+                        <option selected>5 estrellas</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Estado</label>
+                    <select>
+                        <option>Visible</option>
+                        <option>Oculta</option>
+                        <option>Reportada</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Comentario</label>
+                <textarea rows="7" placeholder="Contenido de la reseña">Excelente ambiente, muy bonito lugar y la atención fue muy buena. La experiencia general fue agradable.</textarea>
+            </div>
+
+            <div class="form-grid">
+                <div class="field">
+                    <label>Fecha</label>
+                    <input type="text" value="07/03/2026" placeholder="Fecha">
+                </div>
+
+                <div class="field">
+                    <label>Motivo de moderación</label>
+                    <input type="text" placeholder="Opcional">
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <a href="{{ url_for('admin.reviews') }}" class="btn btn-ghost">Cancelar</a>
+                <button type="button" class="btn btn-primary">Guardar cambios</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="edit-side-card">
+        <h3>Vista previa</h3>
+        <div class="review-preview-card">
+            <div class="review-head">
+                <h4>La Terraza</h4>
+                <span class="pill">5 estrellas</span>
+            </div>
+            <p class="review-text">Excelente ambiente, muy bonito lugar y la atención fue muy buena. La experiencia general fue agradable.</p>
+            <div class="meta-row">
+                <span>Usuario: Mariana López</span>
+                <span>07/03/2026</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

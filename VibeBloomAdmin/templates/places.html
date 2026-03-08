@@ -1,0 +1,86 @@
+{% extends 'base.html' %}
+
+{% block title %}Lugares | VibeBloom Admin{% endblock %}
+{% block page_title %}Gestión de lugares{% endblock %}
+{% block page_subtitle %}Visualización general de los lugares registrados{% endblock %}
+
+{% block content %}
+<div class="toolbar">
+    <input type="text" class="search-input big" placeholder="Buscar lugar, ciudad o tipo...">
+    <div class="toolbar-actions">
+        <button type="button" class="btn btn-ghost">Filtrar</button>
+        <button type="button" class="btn btn-primary">Nuevo lugar</button>
+    </div>
+</div>
+
+<div class="cards-grid">
+    <div class="place-card">
+        <div class="place-image placeholder"></div>
+        <div class="place-body">
+            <div class="pill-row">
+                <span class="pill">Restaurante</span>
+                <span class="pill">Querétaro</span>
+            </div>
+
+            <h3>La Terraza</h3>
+            <p>Espacio moderno con ambiente relajado, ideal para reuniones y salidas.</p>
+
+            <div class="meta-row">
+                <span>ID: 1</span>
+                <span>Usuario: Rafael</span>
+            </div>
+
+            <div class="card-actions">
+                <a href="/admin/places/edit/1" class="btn btn-primary">Editar</a>
+                <button type="button" class="btn btn-danger">Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="place-card">
+        <div class="place-image placeholder"></div>
+        <div class="place-body">
+            <div class="pill-row">
+                <span class="pill">Cafetería</span>
+                <span class="pill">CDMX</span>
+            </div>
+
+            <h3>Luna Café</h3>
+            <p>Un lugar tranquilo con diseño cálido y enfoque en experiencia visual.</p>
+
+            <div class="meta-row">
+                <span>ID: 2</span>
+                <span>Usuario: Andrea</span>
+            </div>
+
+            <div class="card-actions">
+                <a href="/admin/places/edit/2" class="btn btn-primary">Editar</a>
+                <button type="button" class="btn btn-danger">Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="place-card">
+        <div class="place-image placeholder"></div>
+        <div class="place-body">
+            <div class="pill-row">
+                <span class="pill">Parque</span>
+                <span class="pill">Monterrey</span>
+            </div>
+
+            <h3>Parque Aurora</h3>
+            <p>Área abierta con vista agradable, ideal para pasar la tarde.</p>
+
+            <div class="meta-row">
+                <span>ID: 3</span>
+                <span>Usuario: Carlos</span>
+            </div>
+
+            <div class="card-actions">
+                <a href="/admin/places/edit/3" class="btn btn-primary">Editar</a>
+                <button type="button" class="btn btn-danger">Eliminar</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

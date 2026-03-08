@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block title %}Reseñas | VibeBloom Admin{% endblock %}
+{% block page_title %}Gestión de reseñas{% endblock %}
+{% block page_subtitle %}Comentarios y opiniones de los usuarios{% endblock %}
+
+{% block content %}
+<div class="toolbar">
+    <input type="text" class="search-input big" placeholder="Buscar reseña, usuario o lugar...">
+    <div class="toolbar-actions">
+        <button class="btn btn-ghost">Filtrar</button>
+    </div>
+</div>
+
+<div class="reviews-list">
+    <div class="review-card">
+        <div class="review-head">
+            <h3>La Terraza</h3>
+            <span class="pill">5 estrellas</span>
+        </div>
+
+        <p class="review-text">
+            Excelente ambiente, muy bonito lugar y la atención fue muy buena.
+        </p>
+
+        <div class="meta-row">
+            <span>Usuario: Mariana López</span>
+            <span>Fecha: 07/03/2026</span>
+        </div>
+
+        <div class="card-actions">
+            <a href="{{ url_for('admin.edit_review', review_id=1) }}" class="btn btn-primary">Editar</a>
+            <button class="btn btn-danger">Eliminar</button>
+        </div>
+    </div>
+
+    <div class="review-card">
+        <div class="review-head">
+            <h3>Luna Café</h3>
+            <span class="pill">4 estrellas</span>
+        </div>
+
+        <p class="review-text">
+            Muy bonito visualmente, aunque podría mejorar la rapidez del servicio.
+        </p>
+
+        <div class="meta-row">
+            <span>Usuario: Rafael</span>
+            <span>Fecha: 06/03/2026</span>
+        </div>
+
+        <div class="card-actions">
+            <a href="{{ url_for('admin.edit_review', review_id=2) }}" class="btn btn-primary">Editar</a>
+            <button class="btn btn-danger">Eliminar</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
